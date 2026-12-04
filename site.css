@@ -40,3 +40,40 @@ body .hero h1 span {
 .hero > * {
     min-width: 0;
 }
+/* Final typography adjustment */
+body {
+    font-size: 14px !important;
+}
+
+body h1,
+body .hero h1,
+body .hero h1 span {
+    font-size: clamp(24px, 2.5vw, 36px) !important;
+    line-height: 1.4 !important;
+    letter-spacing: -0.04em !important;
+    word-break: keep-all !important;
+}
+
+h2 {
+    font-size: 24px !important;
+}
+
+h3 {
+    font-size: 18px !important;
+}
+
+.hero p {
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+}
+
+nav a {
+    font-size: 13px !important;
+}
+
+@media (max-width: 768px) {
+    body .hero h1,
+    body .hero h1 span {
+        font-size: 26px !important;
+    }
+}
